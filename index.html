@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Discover fashion, electronics, beauty and home essentials at AB Shopping Mall.">
+  <title>AB Shopping Mall | Shop Everything You Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">✨ Welcome to AB Shopping Mall — Discover something special today</div>
+  <header class="header">
+    <a class="brand" href="#" aria-label="AB Shopping Mall home"><span class="brand-mark">AB</span><span>AB <b>SHOPPING MALL</b><small>YOUR EVERYDAY MARKETPLACE</small></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#categories">Categories</a><a href="#products">Shop</a><a href="#about">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Show search">⌕</button>
+      <button class="cart-btn" id="cartOpen" aria-label="Open shopping bag">Bag <span id="cartCount">0</span></button>
+      <button class="menu-btn" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+  <div class="search-panel" id="searchPanel"><input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products"><button id="searchClose">Close</button></div>
+  <nav class="mobile-nav" id="mobileNav"><a href="#home">Home</a><a href="#categories">Categories</a><a href="#products">Shop</a><a href="#about">About</a></nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE PLACE TO FIND YOUR FAVOURITES</p>
+        <h1>Good finds.<br><em>Great feeling.</em></h1>
+        <p class="hero-text">Explore a handpicked collection of fashion, tech, beauty and home essentials — all in one place.</p>
+        <a class="primary-btn" href="#products">Explore the collection <span>↗</span></a>
+        <div class="hero-note"><span class="note-dot"></span> A little something for everyone</div>
+      </div>
+      <div class="hero-art" aria-label="Stylish shopping bags and decorative shapes">
+        <div class="sun"></div><div class="hero-card card-one"><span>NEW</span><strong>Fresh<br>arrivals</strong><small>Find your next favourite</small></div>
+        <div class="shopping-bag bag-back">AB</div><div class="shopping-bag bag-front"><span>GOOD<br>THINGS<br>INSIDE</span></div>
+        <div class="hero-sticker">SHOP<br>HAPPY ✦</div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Store highlights">
+      <div><span>✦</span><b>Curated picks</b><small>Made for everyday living</small></div>
+      <div><span>♡</span><b>Something for all</b><small>Explore different categories</small></div>
+      <div><span>☼</span><b>Easy browsing</b><small>Simple and smooth shopping</small></div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-heading"><div><p class="eyebrow">EXPLORE YOUR STYLE</p><h2>Shop by category</h2></div><p>Little discoveries, big favourites.</p></div>
+      <div class="category-grid">
+        <button class="category-tile fashion" data-category="Fashion"><span class="category-symbol">✧</span><span>Fashion</span><small>Everyday style</small></button>
+        <button class="category-tile tech" data-category="Electronics"><span class="category-symbol">◉</span><span>Electronics</span><small>Smart essentials</small></button>
+        <button class="category-tile beauty" data-category="Beauty"><span class="category-symbol">✿</span><span>Beauty</span><small>Your self-care edit</small></button>
+        <button class="category-tile home" data-category="Home"><span class="category-symbol">⌂</span><span>Home & Living</span><small>Make it yours</small></button>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading"><div><p class="eyebrow">A FEW THINGS YOU'LL LOVE</p><h2>Popular picks</h2></div><div class="filters"><button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Fashion">Fashion</button><button class="filter" data-filter="Electronics">Tech</button><button class="filter" data-filter="Beauty">Beauty</button><button class="filter" data-filter="Home">Home</button></div></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="demo-note">Demo storefront: product names and prices are sample content and can be customised.</p>
+    </section>
+
+    <section class="promo">
+      <div><p class="eyebrow">A BETTER WAY TO BROWSE</p><h2>Your favourites,<br>all under one roof.</h2><p>From daily essentials to thoughtful little treats, take your time and explore.</p><a href="#products" class="light-btn">Start exploring ↗</a></div>
+      <div class="promo-shapes"><div class="promo-circle">AB<br><small>SHOP</small></div><div class="promo-tag">GOOD<br>CHOICES<br>LIVE HERE</div></div>
+    </section>
+
+    <section class="about section" id="about"><p class="eyebrow">A NOTE FROM US</p><h2>Welcome to your<br><em>happy shopping place.</em></h2><p>AB Shopping Mall brings different shopping categories together in one easy-to-explore online destination. Browse at your own pace and discover items that suit your everyday life.</p><div class="owner">Website by <strong>Abdul Baser</strong></div></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">AB</span><span>AB <b>SHOPPING MALL</b><small>YOUR EVERYDAY MARKETPLACE</small></span></a><p>© <span id="year"></span> AB Shopping Mall. All rights reserved.</p><a href="#home">Back to top ↑</a></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Shopping bag</h2></div><button id="cartClose" class="close-btn" aria-label="Close bag">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Your bag is waiting for something lovely.</p></div>
+    <div class="cart-bottom"><div><span>Subtotal</span><strong id="cartTotal">Rs. 0</strong></div><button class="primary-btn checkout" id="checkoutBtn">Continue <span>↗</span></button><small>Demo only — checkout is not connected to payments.</small></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
